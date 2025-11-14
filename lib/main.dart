@@ -4,6 +4,8 @@ import 'widgets/my_plants_screen.dart';
 import 'widgets/plant_catalog_screen.dart';
 import 'widgets/plant_details_screen.dart';
 
+//aboba 6
+
 void main() {
   runApp(MyApp());
 }
