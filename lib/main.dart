@@ -1,3 +1,4 @@
+import 'package:fluter_pr5/widgets/profile_screen.dart';
 import 'package:flutter/material.dart';
 import 'widgets/login_screen.dart';
 import 'widgets/my_plants_screen.dart';
@@ -21,6 +22,7 @@ class MyApp extends StatelessWidget {
         '/my_plants': (context) => MyPlantsScreen(),
         '/catalog': (context) => PlantCatalogScreen(),
         '/plant_details': (context) => PlantDetailsScreen(),
+        '/profile': (context) => ProfileScreen(),
       },
     );
   }
