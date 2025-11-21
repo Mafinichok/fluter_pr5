@@ -1,3 +1,4 @@
+import 'package:fluter_pr5/widgets/profile_screen.dart';
 import 'package:flutter/material.dart';
 import '../models/plant.dart';
 import '../forms/plant_card.dart';
@@ -51,6 +52,20 @@ class _MyPlantsScreenState extends State<MyPlantsScreen> {
             nameController: _nameController,
             onAdd: _addPlant,
             onCatalog: () => Navigator.pushNamed(context, '/catalog'),
+          ),
+          ElevatedButton(
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => const ProfileScreen()),
+              );
+            },
+            style: ElevatedButton.styleFrom(
+              backgroundColor: Colors.blue,
+              foregroundColor: Colors.white,
+              padding: const EdgeInsets.symmetric(horizontal: 30, vertical: 15),
+            ),
+            child: const Text('Перейти в профиль'),
           ),
         ],
       ),

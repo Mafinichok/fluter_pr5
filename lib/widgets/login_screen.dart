@@ -1,3 +1,4 @@
+import 'package:fluter_pr5/widgets/signup_screen.dart';
 import 'package:flutter/material.dart';
 
 class LoginScreen extends StatefulWidget {
@@ -9,6 +10,26 @@ class _LoginScreenState extends State<LoginScreen> {
   final _loginController = TextEditingController();
   final _passwordController = TextEditingController();
   bool _obscurePassword = true;
+
+
+
+  final List<String> _routes = const [
+    '/',
+    '/my_plants',
+    '/plant_catalog',
+    '/plant_details',
+    '/signup',
+    '/profile',
+  ];
+
+  void _onNavigationTapped(int index) {
+    if (index < _routes.length) {
+      Navigator.of(context).pushReplacementNamed(_routes[index]);
+    }
+  }
+
+
+
 
 
   @override
@@ -143,7 +164,7 @@ class _LoginScreenState extends State<LoginScreen> {
               ),
               child: ElevatedButton(
                 onPressed: () {
-                  Navigator.pushNamed(context, '/my_plants');
+                  _onNavigationTapped(1);
                 },
                 style: ElevatedButton.styleFrom(
                   backgroundColor: Colors.transparent,
@@ -160,6 +181,19 @@ class _LoginScreenState extends State<LoginScreen> {
                     fontWeight: FontWeight.bold,
                   ),
                 ),
+              ),
+
+            ),
+            TextButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => SignupScreen()),
+                );
+              },
+              child: const Text(
+                'Нет аккаунта? Зарегистрируйтесь',
+                style: TextStyle(color: Colors.green),
               ),
             ),
           ],

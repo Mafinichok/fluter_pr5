@@ -19,7 +19,7 @@ class _PlantCatalogScreenState extends State<PlantCatalogScreen> {
       setState(() {
         _plants.add(Plant(
           name: name,
-          description: description, // description теперь передается
+          description: description,
         ));
       });
     }
